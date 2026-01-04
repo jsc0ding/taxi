@@ -39,3 +39,8 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# Bot files
+bot.log
+bot.pid
+*.xlsx

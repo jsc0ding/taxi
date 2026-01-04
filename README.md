@@ -17,8 +17,6 @@ Telegram bot taksi va pochta xizmatlari uchun.
 - 👥 **Userlar** - Foydalanuvchilar ro'yxati
 - 📮 **Pochta loglar** - Pochta tarixi
 - 📈 **Haftalik Excel** - Excel formatda statistika
-- 🗄 **Database statistika** - PostgreSQL ma'lumotlari
-- 🗑 **Ma'lumotlarni tozalash** - Database tozalash
 
 ## 🚀 O'rnatish
 
@@ -27,21 +25,14 @@ Telegram bot taksi va pochta xizmatlari uchun.
 pip install -r requirements.txt
 ```
 
-### 2. .env faylini sozlash
-```env
-TELEGRAM_TOKEN=your_bot_token
-ADMIN_CHAT_ID=your_admin_id
-DATABASE_URL=your_postgresql_url
-```
-
-### 3. Database jadvallarini yaratish
+### 2. Database jadvallarini yaratish
 ```bash
 python create_tables.py
 ```
 
-### 4. Botni ishga tushirish
+### 3. Botni ishga tushirish
 ```bash
-python main_with_mongodb.py
+python main.py
 ```
 
 ## 📊 Database
@@ -53,22 +44,19 @@ PostgreSQL (Neon) ishlatiladi:
 - **pochta_log** - Pochta tarixi
 - **buyurtma_tarixi** - Buyurtmalar tarixi
 
-## ⚡ Optimizatsiya
-
-- **Connection Pool** - PostgreSQL connection pool (1-20 connections)
-- **Telegram Pool** - 100 ta parallel connection
-- **Tez ishlash** - 5-10x tezroq database operatsiyalar
-
 ## 📝 Buyruqlar
 
+### Foydalanuvchilar uchun:
 - `/start` - Botni boshlash
 - `/myid` - O'z ID ingizni ko'rish
-- `/adminpanel` - Admin panel (faqat adminlar uchun)
+- `/buyurtmalarim` - Buyurtmalar tarixi
+
+### Adminlar uchun:
+- `/adminpanel` - Admin panel
+- `/drivers` - Shofyorlar ro'yxati
+- `/orders` - Buyurtmalar ro'yxati
+- `/haftalik` - Haftalik statistika (Excel)
 
 ## 👨‍💻 Muallif
 
 Telegram: @Taksi0070
-
-## 📄 Litsenziya
-
-MIT License
